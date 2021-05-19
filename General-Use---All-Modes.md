@@ -1,4 +1,5 @@
-# General Use and Common UI for All Modes
+# General Use and Common GUI for All Modes
+To run the FinetuneReFormatter GUI, execute baseGUI.py with your Python interpreter.
 ## Intro Screen
 Open a file or go to TokenExplorer mode.
 ## Top Menu

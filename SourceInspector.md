@@ -9,7 +9,7 @@ If SourceInspector finds 'bad newlines', clicking the [Move cursor to bad line] 
 ### LineEnd
 LineEnd mode checks the end of lines for the presence of certain characters/strings and considers lines not ending in either of them as bad.  
 The current list of proper 'line enders': '.', '!', '?', '<|endoftext|>', '”', '“', ':', '—', '*', ')', '_', '’', ']', ',', '"'  
-(These will be configurable through settings in upcoming versions, but can currently changed by editing line 353 of baseGUI.py.)
+(These will be configurable through settings in upcoming versions, but can currently be changed by editing line 353 of baseGUI.py.)
 ### InLine
 InLine mode checks for the presence of 'line enders' anywhere in each line, and considers lines that lack any 'line enders' bad.  
 This mode will not consider headlines or paragraph headers as bad, but still spots lines that are most likely containing only a fragment of a sentence.  

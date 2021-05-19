@@ -28,6 +28,6 @@ Warning: This will currently overwrite existing ChunkFile without any warning!
 #### ChunkFile Data Format
 The ChunkFile data format is JSON, containing a 'projectData' object and an array of chunk objects ('chunks').  
 The projectData object contains the target number of tokens per chunk specified at creation of the ChunkFile (targetTknsPerChunk) and a chunk type data object (tagTypeData). Chunk type data determines how chunks of different types will be formatted when they are combined into the finished formatted text. More on chunk type handling in the ChunkCombiner mode documentation.  
-The 'chunks' array contains the chunk objects, each containing the content 'text' of the chunk and their 'type'.
+The 'chunks' array contains the chunk objects, each containing the content 'text' of the chunk and its 'type'.
 ## Miscellaneous Tweaks And Fixes
 [Remove spaces at line ends] button: Removes all space characters from the end of lines by replacing ` \n` with `\n`.

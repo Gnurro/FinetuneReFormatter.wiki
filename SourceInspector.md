@@ -1,6 +1,7 @@
 # SourceInspector Mode
 Shows data content of .txt plaintext data and checks for common raw text data issues.  
-![SourceInspector Mode in LineEnd mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_LineEndMode.jpg)
+![SourceInspector Mode in LineEnd mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_LineEndMode.jpg)  
+Token count can be shown at the top by clicking the [Count tokens] button. The 'Instant token count' checkbox enables a (re)count of tokens on every change of the text, but may make ReFormatter unresponsive when handling large texts.
 ## Line Checking Modes
 Currently there are three different modes to check for newline issues. The newline checking modes are selected using the dropdown menu at the top.  
 ![Newline Mode Selector](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_newlineModes.jpg)  

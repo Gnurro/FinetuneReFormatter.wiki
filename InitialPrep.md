@@ -12,7 +12,7 @@ Warning: This will currently overwrite existing 'sentence file' without any warn
 (File selection dialog planned for upcoming versions.)
 ## Chunking
 Set chunk parameters, placeholder chunk inserts, create chunks and export as ChunkFile.  
-(Documentation of specifics will be added here later.)
+(Documentation of specifics will be added here later.)  
 Warning: This will currently overwrite existing ChunkFile without any warning!  
 ## Miscellaneous Tweaks And Fixes
 [Remove spaces at line ends] button: Removes all space characters from the end of lines by replacing ` \n` with `\n`.

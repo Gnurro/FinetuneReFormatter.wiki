@@ -1,8 +1,15 @@
 This is intended to become a full walkthrough on how to turn any text into well-formatted textadventure data using FinetuneReFormatter.
 # textadventure Format
-(Format specifications will go here.)
+(Format specifications will go here.)  
+Textadventure text *must* contain player inputs separated by newlines, and marked with a character at the beginning of the line, which traditionally is > .  
+(Example to be added.)  
+#### Perspective and Tense
+The traditional person perspective is second person (abbreviated as 2ndP), but third person (abbreviated as 3rdP) is also viable. Most player inputs should begin with either the second person pronoun You, or, for 3rdP texts, with the name of the acting character.  
+The traditional tense is present tense. Past tense can be viable as well, but is better used for background information, and can help separate it from 'what's currently hapnnening'.
 # Picking Good Source Texts
-(What to look for when selecting texts to reformat, and which texts are easier to reformat.)
+(What to look for when selecting texts to reformat, and which texts are easier to reformat.)  
+#### CYOA
+CYOA texts are good as a base, as they usually already are in 2ndP and present tense. However, choices have to be pruned from the data, and a certain path through the choices should be chosen to be used as the source. Player inputs still have to be inserted, as choices are usually too far apart for textadventure.
 # Inspection and Initial Preparation
 (How to use the SourceInspector and InitialPrep modes to clean a source text and turn it into a ChunkFile.)
 # Making It Flow: Using ChunkStack Mode

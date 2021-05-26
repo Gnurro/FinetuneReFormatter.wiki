@@ -5,8 +5,8 @@ Textadventure text *must* contain player inputs separated by newlines, and marke
 This is how it should look (roughly):  
 <pre>You are a wizard looking for a familiar.
 > You read a book about types of familiars.
-The book contains descriptions of typical familiars: Cats, ravens, toads and owls, but also more exotic animals.
-> You look up the more exotic animals in the book.
+The book contains descriptions of typical familiars: Cats, ravens, toads and owls, but also more exotic familiars.
+> You look up the more exotic familiars in the book.
 There are chapters about salamanders, imps and aether wyrms.
 > You read about aether wyrms.
 Aether wyrms are small, dragonlike lizards with short wings. They are about as intelligent as a housecat, but fiercely loyal to their owners. They have low-level magical powers, making them a favorite for wizards who want a truly magical companion.</pre>

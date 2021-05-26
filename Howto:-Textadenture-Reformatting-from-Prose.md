@@ -3,13 +3,13 @@ This is intended to become a full walkthrough on how to turn any text into well-
 (Format specifications will go here.)  
 Textadventure text *must* contain player inputs separated by newlines, and marked with a character at the beginning of the line, which traditionally is > .  
 This is how it should look (roughly):  
-You are a wizard looking for a familiar.  
-> You read a book about types of familiars.  
-The book contains descriptions of typical familiars: Cats, ravens, toads and owls, but also more exotic animals.  
-> You look up the more exotic animals in the book.  
-There are chapters about salamanders, imps and aether wyrms.  
-> You read about aether wyrms.  
-Aether wyrms are small, dragonlike lizards with short wings. They are about as intelligent as a housecat, but fiercely loyal to their owners. They have low-level magical powers, making them a favorite for wizards who want a truly magical companion.
+<pre>You are a wizard looking for a familiar.
+> You read a book about types of familiars.
+The book contains descriptions of typical familiars: Cats, ravens, toads and owls, but also more exotic animals.
+> You look up the more exotic animals in the book.
+There are chapters about salamanders, imps and aether wyrms.
+> You read about aether wyrms.
+Aether wyrms are small, dragonlike lizards with short wings. They are about as intelligent as a housecat, but fiercely loyal to their owners. They have low-level magical powers, making them a favorite for wizards who want a truly magical companion.</pre>
 #### Tokens
 Input and source text sections, collectively called 'chunks', should have a certain number of tokens each, lying between certain thresholds to fit with the implementation that will eventually use the finetuned model.  
 For NovelAI, this is currently around 40 tokens. This value will be used in preparing ChunkFiles later.

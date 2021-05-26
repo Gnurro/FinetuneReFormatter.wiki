@@ -21,7 +21,7 @@ The traditional tense is present tense. Past tense can be viable as well, but is
 #### CYOA
 CYOA texts are good as a base, as they usually already are in 2ndP and present tense. However, choices have to be pruned from the data, and a certain path through the choices should be chosen to be used as the source. Player inputs still have to be inserted, as choices are usually too far apart for textadventure.
 #### Traditional Text Adventure Texts
-These are often already in a fitting style, but usually lack player inputs. Some available sources have possible actions with the descriptive text, and adapting those into training data is as easy as picking on and using it as player input.
+These are often already in a fitting style, but usually lack player inputs. Some available sources have possible actions with the descriptive text, and adapting those into training data is as easy as picking one and using it as player input.
 #### Adventure Logs
 Logs from traditional text adventures and *other, more modern sources* can usually be adapted easily, if not used outright if they are written well.
 #### Narrative Prose

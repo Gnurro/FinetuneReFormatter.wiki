@@ -2,10 +2,20 @@ This is intended to become a full walkthrough on how to turn any text into well-
 # textadventure Format
 (Format specifications will go here.)  
 Textadventure text *must* contain player inputs separated by newlines, and marked with a character at the beginning of the line, which traditionally is > .  
-(Example to be added.)  
+This is how it should look (roughly):  
+You are a wizard looking for a familiar.  
+> You read a book about types of familiars.  
+The book contains descriptions of typical familiars: Cats, ravens, toads and owls, but also more exotic animals.  
+> You look up the more exotic animals in the book.  
+There are chapters about salamanders, imps and aether wyrms.  
+> You read about aether wyrms.  
+Aether wyrms are small, dragonlike lizards with short wings. They are about as intelligent as a housecat, but fiercely loyal to their owners. They have low-level magical powers, making them a favorite for wizards who want a truly magical companion.
+#### Tokens
+Input and source text sections, collectively called 'chunks', should have a certain number of tokens each, lying between certain thresholds to fit with the implementation that will eventually use the finetuned model.  
+For NovelAI, this is currently around 40 tokens. This value will be used in preparing ChunkFiles later.
 #### Perspective and Tense
 The traditional person perspective is second person (abbreviated as 2ndP), but third person (abbreviated as 3rdP) is also viable. Most player inputs should begin with either the second person pronoun You, or, for 3rdP texts, with the name of the acting character.  
-The traditional tense is present tense. Past tense can be viable as well, but is better used for background information, and can help separate it from 'what's currently hapnnening'.
+The traditional tense is present tense. Past tense can be viable as well, but is better used for background information, and can help separate it from 'what's currently happening'.
 # Picking Good Source Texts
 (What to look for when selecting texts to reformat, and which texts are easier to reformat.)  
 #### CYOA
@@ -14,6 +24,8 @@ CYOA texts are good as a base, as they usually already are in 2ndP and present t
 These are often already in a fitting style, but usually lack player inputs. Some available sources have possible actions with the descriptive text, and adapting those into training data is as easy as picking on and using it as player input.
 #### Adventure Logs
 Logs from traditional text adventures and *other, more modern sources* can usually be adapted easily, if not used outright if they are written well.
+#### Narrative Prose
+Reformatting from prose may take more effort than using sources mentioned above, but is the only way to incorporate classic literature and the like into a textadventure dataset. Since it takes the most extensive amount of editing, this will be the type of source data used for this how-to.
 # Inspection and Initial Preparation
 (How to use the SourceInspector and InitialPrep modes to clean a source text and turn it into a ChunkFile.)
 # Making It Flow: Using ChunkStack Mode

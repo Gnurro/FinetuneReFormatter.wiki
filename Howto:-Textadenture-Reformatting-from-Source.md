@@ -78,7 +78,7 @@ Here, various statistics can be calculated and simple fixes applied to the curre
 #### QuickFixes
 Quick one-click text fixes can be found in the form of buttons at the bottom.  
 To automatically remove all double newlines still present in the current text, simply click the [Remove double newlines] button. (To check the result, go back to SourceInspector mode.)
-### Chunking - Creating Chunkfiles
+### Chunking - Creating ChunkFiles
 One of the core features of FinetuneReFormatter, the chunking utility in InitialPrep mode allows to easily split source texts into 'chunks': Small text portions containing full sentences with a defined token amount. These are contained in the ChunkFile file format, which is used to conveniently handle chunks of different types and is intended to make creation of textadventure-formatted (and possibly other rolling-context) data easy and convenient.  
 Once major source text flaws have been fixed using SourceInspector and QuickFixes, the next step in textadventure reformatting is the creation of a ChunkFile. Default settings are set to fit with the default generation parameters of NovelAI.  
 (WIP; explanation of chunking process planned to go here.)  

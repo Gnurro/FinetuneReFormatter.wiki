@@ -12,7 +12,7 @@ There are chapters about salamanders, imps and aether wyrms.
 Aether wyrms are small, dragonlike lizards with short wings. They are about as intelligent as a housecat, but fiercely loyal to their owners. They have low-level magical powers, making them a favorite for wizards who want a truly magical companion.</pre>
 #### Tokens
 Input and source text sections, collectively called 'chunks', should have a certain number of tokens each, lying between certain thresholds to fit with the implementation that will eventually use the finetuned model.  
-For NovelAI, this is currently around 40 tokens for source text chunks. This value will be used in preparing ChunkFiles later.
+For NovelAI, this is currently around 40 tokens for source text chunks. This value will be used in preparing ChunkFiles later. Making the handling of these limitations convenient is at the core of FinetuneReFormatter.
 #### Perspective and Tense
 The traditional person perspective is second person (abbreviated as 2ndP), but third person (abbreviated as 3rdP) is also viable. Most player inputs should begin with either the second person pronoun 'You', or, for 3rdP texts, with the name of the acting character.  
 The traditional tense is present tense. Player inputs (actions) and game/AI outputs (results) are 'happening right now'. In terms of style, this is intended to allow for better player agency and to avoid the impression of actions and results 'having already happened', as past tense would suggest, while leaving the results open. Future tense might suggest a degree of predictability that would be unfitting for an adventure.  

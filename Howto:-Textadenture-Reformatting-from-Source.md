@@ -67,7 +67,7 @@ This is the example text after all LineEnd flaws have been removed (paragraphs h
 ![SourceInspector after LineEnd fixing](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1_fixdLineEnds.jpg)   
 However, there are still double newlines, as can be seen with NoDoubles newline checking mode active:  
 ![SourceInspector showing double newlines](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1_unfixdDoubles.jpg)  
-While these can be removed 'by hand' by going through he occurrences and deleting them, FinetuneReFormatter has a 'QucikFixes' to automatically remove simple flaws like double newlines. These can found in the form of buttons in its InitialPrep mode.
+While these can be removed 'by hand' by going through he occurrences and deleting them, FinetuneReFormatter has 'QuickFixes' to automatically remove simple flaws like double newlines. These can be found in the form of buttons in InitialPrep mode.
 ## InitialPrep Mode
 To go to InitialPrep mode from SourceInspector mode, select it from the Mode menu at the top:  
 ![Using the Mode menu to go to InitialPrep mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_goToInitialPrep.jpg)  

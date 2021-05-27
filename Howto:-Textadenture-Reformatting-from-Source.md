@@ -62,7 +62,7 @@ InLine mode checks for 'line enders' anywhere in the line, and considers lines t
 NoDoubles mode checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
 #### Fixing Line Break Flaws
 (QuickFix for the text block format shown here is planned.)  
-Using the newline checking tools, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.
+Using the newline checking tools, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (v0.1.2: Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.
 # Making It Flow: Using ChunkStack Mode
 (How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.)
 # Combining Chunks and the Finished Product

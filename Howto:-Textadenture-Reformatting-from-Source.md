@@ -51,11 +51,18 @@ Going through the text and removing these content flaws first can ease the later
 ### Line Break Flaws
 One of the major flaws many text sources come with are related to line breaks/newline characters. GPT models perceive line breaks as changes in topic/theme - but they are often part of text sources for the sake of (human) readability. A line break occurring in the middle of a sentence will make it hard for the model to learn the connections in that sentence.  
 (QuickFix for the text block format shown here is planned.)  
+#### 'Bad Newline' Checking
 SourceInspector has multiple modes to find the position of badly placed newline characters.  
 These can be selected using the dropdown at the top. To the right of the newline checking mode selection, the currently focused occurence 'bad newline' and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the back/forward buttons - this will place the text cursor exactly at the position of the occurrence.  
+#### LineEnd Newline Checking Mode
 LineEnd mode checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  
+#### InLine Newline Checking Mode
 InLine mode checks for 'line enders' anywhere in the line, and considers lines that contain none of them 'bad'.  
-NoDoubles mode checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)
+#### NoDoubles Newline Checking Mode
+NoDoubles mode checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
+#### Fixing Line Break Flaws
+(QuickFix for the text block format shown here is planned.)  
+Using the newline checking tools, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.
 # Making It Flow: Using ChunkStack Mode
 (How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.)
 # Combining Chunks and the Finished Product

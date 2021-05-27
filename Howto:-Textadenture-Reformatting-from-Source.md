@@ -38,12 +38,24 @@ Click the [Open File] button and select the source text file to be worked on.
 Source text files must be UTF-8 paintext files with the `.txt` file extension.  
 (Conversion from other plaintext encodings to UTF-8 is planned for upcoming versions.)  
 Once the file is successfully loaded, its name will be shown in the window title.  
-The file will then be opened and FinetuneReFormatter will display it in SourceInspector mode.
-### SourceInspector Mode
-For this HowTo, the first chapter of Moby Dick will be used. For this purpose, it was simply copied from the Project Gutenberg version and pasted into a separate UTF-8 plaintext file using a text editor (NotePad++, but most text editors will work).  
+The file will then be opened and FinetuneReFormatter will display its content in SourceInspector mode.
+## SourceInspector Mode
+For this HowTo, the first chapter of Moby Dick will be used. For this purpose, it was simply copied from the Project Gutenberg version and pasted into a separate UTF-8 plaintext file using a text editor (NotePad++, but most text editors will work). This is mainly for convenience - smaller files can be handled quicker, especially when it comes to counting tokens and instant text flaw checking.  
 This is how the raw text looks in SourceInspector mode:  
 ![Raw Chapter 1 of Moby Dick in SourceInspector Mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1raw.jpg)  
-(WIP)
+The text can be edited in the main text field. If instant token count is activated, tokens will be immediatly recounted when the text is edited (not advised for large files).  
+NOTE: Edits will not be instantly saved to the file! A * after the file name in the window title indicates that the text was edited, but has not been saved to the file yet. The file can be saved through the File menu or by pressing Ctrl+S.
+### Content Flaws
+While headings like the chapter number and title are usually no issue in prose texts, they can be detrimental in textadventure data. This also applies to page numbers, footnotes, tables and many other formatting conventions - anything but continuous text. Hence, these should be removed.  
+Going through the text and removing these content flaws first can ease the later use of assisted and automated functions of FinetuneReFormatter.
+### Line Break Flaws
+One of the major flaws many text sources come with are related to line breaks/newline characters. GPT models perceive line breaks as changes in topic/theme - but they are often part of text sources for the sake of (human) readability. A line break occurring in the middle of a sentence will make it hard for the model to learn the connections in that sentence.  
+(QuickFix for the text block format shown here is planned.)  
+SourceInspector has multiple modes to find the position of badly placed newline characters.  
+These can be selected using the dropdown at the top. To the right of the newline checking mode selection, the currently focused occurence 'bad newline' and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the back/forward buttons - this will place the text cursor exactly at the position of the occurrence.  
+LineEnd mode checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  
+InLine mode checks for 'line enders' anywhere in the line, and considers lines that contain none of them 'bad'.  
+NoDoubles mode checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)
 # Making It Flow: Using ChunkStack Mode
 (How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.)
 # Combining Chunks and the Finished Product

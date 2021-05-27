@@ -35,8 +35,14 @@ How to use the SourceInspector and InitialPrep modes to clean a source text and 
 Upon starting FinetuneReFormatter, the introduction screen will be shown:  
 ![Introduction Screen](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/IntroScreen_view.jpg)  
 Click the [Open File] button and select the source text file to be worked on.  
-Source text files must be UTF-8 paintext files with the `.txt` file extension. (Conversion from other plaintext encodings to UTF-8 is planned for upcoming versions.)
+Source text files must be UTF-8 paintext files with the `.txt` file extension.  
+(Conversion from other plaintext encodings to UTF-8 is planned for upcoming versions.)  
+Once the file is successfully loaded, its name will be shown in the window title.  
+The file will then be opened and FinetuneReFormatter will display it in SourceInspector mode.
 ### SourceInspector Mode
+For this HowTo, the first chapter of Moby Dick will be used. For this purpose, it was simply copied from the Project Gutenberg version and pasted into a separate UTF-8 plaintext file using a text editor (NotePad++, but most text editors will work).  
+This is how the raw text looks in SourceInspector mode:  
+![Raw Chapter 1 of Moby Dick in SourceInspector Mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1raw.jpg)  
 (WIP)
 # Making It Flow: Using ChunkStack Mode
 (How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.)

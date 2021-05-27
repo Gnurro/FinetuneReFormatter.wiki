@@ -49,21 +49,21 @@ NOTE: Edits will not be instantly saved to the file! A * after the file name in 
 While headings like the chapter number and title are usually no issue in prose texts, they can be detrimental in textadventure data. This also applies to page numbers, footnotes, tables and many other formatting conventions - anything but continuous text. Hence, these should be removed.  
 Going through the text and removing these content flaws first can ease the later use of assisted and automated functions of FinetuneReFormatter.
 ### Line Break Flaws
-One of the major flaws many text sources come with are related to line breaks/newline characters. GPT models perceive line breaks as changes in topic/theme - but they are often part of text sources for the sake of (human) readability. A line break occurring in the middle of a sentence will make it hard for the model to learn the connections in that sentence.  
+One of the major flaws many text sources come with is the use of large amounts of line breaks/newline characters. GPT models perceive line breaks as changes in topic/theme - but they are often part of text sources for the sake of (human) readability. A line break occurring in the middle of a sentence will make it hard for the model to learn the connections in that sentence.  
 (QuickFix for the text block format shown here is planned.)  
 #### 'Bad Newline' Checking
 SourceInspector has multiple checkers to find the position of badly placed newline characters.  
 ![Line Checking details](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_lineCheck.jpg)  
-These can be selected using the dropdown at the top (a). To the right of the newline checker selection (b), the currently focused 'bad newline' occurence and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the back (c) and forward (d) buttons - this will place the text cursor exactly after the occurrence.  
+These can be selected using the dropdown at the top (a). To the right of the newline checker selection (b), the currently focused 'bad newline' occurence and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the [◄] back (c) and [►] forward (d) buttons - this will place the text cursor exactly after the occurrence.  
 #### LineEnd Newline Checker
-LineEnd mode checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  
+LineEnd checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  
 #### InLine Newline Checker
-InLine mode checks for 'line enders' anywhere in the line, and considers lines that contain none of them 'bad'.  
+InLine checks for 'line enders' anywhere in each line, and considers lines that contain none of them 'bad'.  
 #### NoDoubles Newline Checker
-NoDoubles mode checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
+NoDoubles checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
 #### Fixing Line Break Flaws
 (QuickFix for the text block format shown here is planned.)  
-Using the newline checking tools, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (v0.1.2: Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.  
+Using the newline checkers, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (v0.1.2: Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.  
 This is the example text after all LineEnd flaws have been removed (paragraphs have also been consolidated into single lines):  
 ![SourceInspector after LineEnd fixing](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1_fixdLineEnds.jpg)   
 However, there are still double newlines, as can be seen with NoDoubles newline checking mode active:  

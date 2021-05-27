@@ -55,11 +55,11 @@ One of the major flaws many text sources come with are related to line breaks/ne
 SourceInspector has multiple checkers to find the position of badly placed newline characters.  
 ![Line Checking details](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_lineCheck.jpg)  
 These can be selected using the dropdown at the top (a). To the right of the newline checker selection (b), the currently focused 'bad newline' occurence and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the back (c) and forward (d) buttons - this will place the text cursor exactly after the occurrence.  
-#### LineEnd Newline Checking Mode
+#### LineEnd Newline Checker
 LineEnd mode checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  
-#### InLine Newline Checking Mode
+#### InLine Newline Checker
 InLine mode checks for 'line enders' anywhere in the line, and considers lines that contain none of them 'bad'.  
-#### NoDoubles Newline Checking Mode
+#### NoDoubles Newline Checker
 NoDoubles mode checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
 #### Fixing Line Break Flaws
 (QuickFix for the text block format shown here is planned.)  

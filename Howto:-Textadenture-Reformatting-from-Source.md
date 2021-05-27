@@ -72,6 +72,17 @@ While these can be removed 'by hand' by going through he occurrences and deletin
 To go to InitialPrep mode from SourceInspector mode, select it from the Mode menu at the top:  
 ![Using the Mode menu to go to InitialPrep mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_goToInitialPrep.jpg)  
 Switching back to SourceInspector mode works the same way.  
+This is how the InitialPrep mode looks:  
+![InitialPrep mode overview](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/InitialPrep_HowTo_overview.jpg)  
+Here, various statistics can be calculated and simple fixes applied to the currently opened text. Chunking for further textadventure formatting is also done here. 
+#### QuickFixes
+Quick one-click text fixes can be found in the form of buttons at the bottom.  
+To automatically remove all double newlines still present in the current text, simply click the [Remove double newlines] button. (To check the result, go back to SourceInspector mode.)
+### Chunking - Creating Chunkfiles
+One of the core features of FinetuneReFormatter, the chunking utility in InitialPrep mode allows to easily split source texts into 'chunks': Small text portions containing full sentences with a defined token amount. These are contained in the ChunkFile file format, which is used to conveniently handle chunks of different types and is intended to make creation of textadventure-formatted (and possibly other rolling-context) data easy and convenient.  
+Once major source text flaws have been fixed using SourceInspector and QuickFixes, the next step in textadventure reformatting is the creation of a ChunkFile. Default settings are set to fit with the default generation parameters of NovelAI.  
+(WIP; explanation of chunking process planned to go here.)  
+For textadventure reformatting, placeholder chunks for player actions should be inserted.  
 # Making It Flow: Using ChunkStack Mode
 (How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.)
 # Combining Chunks and the Finished Product

@@ -31,7 +31,7 @@ Other source types and their handling might be added in the future. (Might add e
 # Inspection and Initial Preparation
 How to use the SourceInspector and InitialPrep modes to clean a source text and turn it into a ChunkFile.  
 (Large parts of this section will also be viable for the preparation of other source texts to be used for finetuning. Common source formatting issues will be handled here.)  
-#### Opening A Source File
+### Opening A Source File
 Upon starting FinetuneReFormatter, the introduction screen will be shown:  
 ![Introduction Screen](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/IntroScreen_view.jpg)  
 Click the [Open File] button and select the source text file to be worked on.  
@@ -52,8 +52,8 @@ Going through the text and removing these content flaws first can ease the later
 One of the major flaws many text sources come with are related to line breaks/newline characters. GPT models perceive line breaks as changes in topic/theme - but they are often part of text sources for the sake of (human) readability. A line break occurring in the middle of a sentence will make it hard for the model to learn the connections in that sentence.  
 (QuickFix for the text block format shown here is planned.)  
 #### 'Bad Newline' Checking
-SourceInspector has multiple checkers to find the position of badly placed newline characters.
-![Line Checking details](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_lineCheck.jpg)
+SourceInspector has multiple checkers to find the position of badly placed newline characters.  
+![Line Checking details](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_lineCheck.jpg)  
 These can be selected using the dropdown at the top (a). To the right of the newline checker selection (b), the currently focused 'bad newline' occurence and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the back (c) and forward (d) buttons - this will place the text cursor exactly after the occurrence.  
 #### LineEnd Newline Checking Mode
 LineEnd mode checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  

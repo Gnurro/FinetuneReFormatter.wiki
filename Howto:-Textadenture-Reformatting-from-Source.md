@@ -1,4 +1,4 @@
-This is intended to become a full walkthrough on how to turn any text into well-formatted textadventure data using FinetuneReFormatter.
+This is intended to become a full walkthrough on how to turn any text into well-formatted textadventure data for GPT finetuning using FinetuneReFormatter.
 # textadventure Format
 Format specification and standards.  
 Textadventure text *must* contain player inputs separated by newlines, and marked with a character at the beginning of the line, which traditionally is > .  

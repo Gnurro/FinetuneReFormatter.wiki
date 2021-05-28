@@ -167,7 +167,7 @@ Check the 'Add newline before'/'Add newline before' checkboxes (**e**) to add li
 PlayerInput chunks should have both of these to separate input lines from source text/intended output lines to follow the format standard.  
 #### Prefix By Chunk Type
 The text in the prefix text field (**f**) will be added to the beginning of each chunk of the corresponding type. If a newline is also added to the beginning, this text will be added after the newline.  
-For player inputs, the standard prefix is `> You`.  
+For player inputs, the standard prefix is `> You `. Note the space character at the end.  
 NOTE: This option is less viable for third person, but different chunk types for different acting characters can be made to still use the batch insert utility. Adding a new chunk type is as simple as using a new chunk type tag in ChunkStack mode.  
 #### Suffix By Chunk Type
 The text in the suffix text field (**g**) will be added to the end of each chunk of the corresponding type. If a newline is also added to the end, this text will be added before the newline.  
@@ -177,3 +177,18 @@ Once chunk type handling data has been set, click the [Save type handling data] 
 NOTE: Changes to chunk type handling data for chunk types that have defined handling data in the ChunkFile will *not* show the (not saved) notification again. Make sure to use the File menu 'Save' at the top  or press [Ctrl]+[S] to save the changes to the ChunkFile.  
 Once chunk type handling is properly set and the handling data saved, ChunkCombiner should look like this:  
 ![ChunkCombiner mode with properly set playerInput chunk type handling](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkCombiner_HowTo_playerInputProperHandling.jpg)  
+#### Finished Data Export
+The combined file suffix (**b**) will be appended to the ChunkFile name to create the name of the exported file. For example: The ChunkFile name `MD_chapter1_raw_40tknChunks.json` will lead to the exported file name `MD_chapter1_raw_40tknChunks_combined.txt`
+Finally, click the [Export combined chunks] button (**c**) to save the properly formatted data. The file will be saved to the location of the opened ChunkFile.  
+### The Finished Data
+The final product is properly formatted textadventure data, ready to be used to finetune a GPT model.  
+It looks like this:  
+<pre>You like to be called Ishmael.
+> You want to travel.
+This year—never mind when precisely—having little or no money in your purse, and nothing particular to interest you on shore, you think you will sail about a little and see the watery part of the world.
+> You think about what you like about sailing.
+It is a way you have of driving off the spleen and regulating the circulation.
+> You think about why you want to go to sea now.
+Whenever you find yourself growing grim about the mouth; whenever it is a damp, drizzly November in your soul; whenever you find yourself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral you meet; and especially whenever your hypos get such an upper hand of you, that it requires a strong moral principle to prevent you from deliberately stepping into the street, and methodically knocking people’s hats off—then, you account it high time to get to sea as soon as you can.
+> You think about alternatives.
+This is your substitute for pistol and ball. With a philosophical flourish Cato throws himself upon his sword; you quietly take to the ship. There is nothing surprising in this.</pre>

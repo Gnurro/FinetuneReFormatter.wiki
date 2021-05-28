@@ -9,4 +9,6 @@
 [textadventure Format](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#textadventure-format)  
 [Picking Good Source Texts](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#picking-good-source-texts)  
 [Inspection and Initial Preparation](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#inspection-and-initial-preparation)  
-[Using ChunkStack Mode](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#making-it-flow-using-chunkstack-mode)
+[Using ChunkStack Mode](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#making-it-flow-using-chunkstack-mode)  
+[Basic Reformatting Edits](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#basic-textadventure-reformatting-edits)  
+[The Flow](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#the-flow)

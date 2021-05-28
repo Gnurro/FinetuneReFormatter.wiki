@@ -178,7 +178,8 @@ NOTE: Changes to chunk type handling data for chunk types that have defined hand
 Once chunk type handling is properly set and the handling data saved, ChunkCombiner should look like this:  
 ![ChunkCombiner mode with properly set playerInput chunk type handling](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkCombiner_HowTo_playerInputProperHandling.jpg)  
 #### Finished Data Export
-The combined file suffix (**b**) will be appended to the ChunkFile name to create the name of the exported file. For example: The ChunkFile name `MD_chapter1_raw_40tknChunks.json` will lead to the exported file name `MD_chapter1_raw_40tknChunks_combined.txt`
+The combined file suffix (**b**) will be appended to the ChunkFile name to create the name of the exported file.  
+For example: The ChunkFile name `MD_chapter1_raw_40tknChunks.json` will lead to the exported file name `MD_chapter1_raw_40tknChunks_combined.txt`  
 Finally, click the [Export combined chunks] button (**c**) to save the properly formatted data. The file will be saved to the location of the opened ChunkFile.  
 ### The Finished Data
 The final product is properly formatted textadventure data, ready to be used to finetune a GPT model.  
@@ -194,4 +195,5 @@ Whenever you find yourself growing grim about the mouth; whenever it is a damp, 
 This is your substitute for pistol and ball. With a philosophical flourish Cato throws himself upon his sword; you quietly take to the ship. There is nothing surprising in this.</pre>  
 ...now hand it over, so we can get back to  
 `> You eat the MacLunky.`  
-asap. 😉
+asap. 😉  
+(This HowTo will be improved and expanded over time as FinetuneReFormatter evolves. Please open an Issue if anything is missing, unclear or does not work as described here!)

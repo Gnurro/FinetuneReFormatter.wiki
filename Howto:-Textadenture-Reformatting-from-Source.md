@@ -115,7 +115,7 @@ To navigate through the ChunkFile, change the 'View beginning at chunk index:' n
 While the number of tokens in individual chunks will be shown immediatly upon editing on the chunk, the total number of tokens in view will only update automatically when the view index is changed. To check the number of tokens in view after editing single chunks without changing the view position, click the [Count] button (**b**) at the top.  
 ### Single Chunk Editing
 ![A single chunk in ChunkStack mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_singleChunk.jpg)  
-A single chunk in view has a text field (**a**) to edit it's text content, the chunks index/ID (**b**) in the ChunkFile, the number of tokens (**c**) in its text content and its type tag (**d**). Each chunk also has a dropdown menu (**e**) for further editing utilities.  
+A single chunk in view has a text field (**a**) to edit its text content, the chunks index/ID (**b**) in the ChunkFile, the number of tokens (**c**) in its text content and its type tag (**d**). Each chunk also has a dropdown menu (**e**) for further editing utilities.  
 NOTE: Chunk text content edits are immediatly applied to the working data, but to preserve edits in the ChunkFile, it has to be saved. This can be done by selecting 'Save' in the File menu at the top or by pressing [Ctrl]+[S] on the keyboard.  
 #### [More] Utilities Dropdown
 ![[More] dropdown options on a ChunkStack chunk](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_chunkMore.jpg)  
@@ -123,6 +123,12 @@ The dropdown allows to insert new chunks above and below the individual chunk, a
 Clicking 'Edit chunk type' makes the chunk type tag field (**d**) editable. This is useful to set inserted chunks to a fitting type.  
 NOTE: Editing type tags should be avoided, if possible, as a typo here will lead to complications later and might be hard to find (in v0.1.2/3; improved type/tag handling is planned, potentially turning the type tag text field into a dropdown to select from chunk types defined elsewhere).  
 (More small fixes for chunk contents, like newline and trailing space character removal, might be added to this in upcoming versions.)  
+## Basic Textadventure Reformatting Edits
+At this point in the textadventure reformatting process, most of the text work will be done.  
+If the text content of source text chunks does not conform to the standard textadventure person perspective (second person singular; 'you'/'me'/'my' for the player character) and standard textadventure tense (present tense; 'The wind blows.'/'You enter the room.'), this the intended point to change these.  
+This requires some decisions on part of the person doing the reformatting: First of all, a character in the story has to be picked as the main/player character who will be addressed as 'you'.  
+(mage goes here)  
+While it is good to refer to one individual character as 'you' throughout the whole text, this might be hard, if not impossible for some sources. In these cases it is viable to add a phrase along the lines of `You are now Queequeg.`, preferably as player input chunk, to change perspective - switching characters. If this is done, it has to be done *explicitly* and at a fitting spot - this is crucial to not teach the model to just switch main character by itself or become 'confused' about how 'you' is when finetuned with the data.  
 ## The Flow
 (WIP)
 # Combining Chunks and the Finished Product

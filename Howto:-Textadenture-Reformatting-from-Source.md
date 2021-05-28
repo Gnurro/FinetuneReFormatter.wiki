@@ -127,8 +127,11 @@ NOTE: Editing type tags should be avoided, if possible, as a typo here will lead
 At this point in the textadventure reformatting process, most of the text work will be done.  
 If the text content of source text chunks does not conform to the standard textadventure person perspective (second person singular; 'you'/'me'/'my' for the player character) and standard textadventure tense (present tense; 'The wind blows.'/'You enter the room.'), this the intended point to change these.  
 This requires some decisions on part of the person doing the reformatting: First of all, a character in the story has to be picked as the main/player character who will be addressed as 'you'.  
-(mage goes here)  
+![ChunkStack chunk with 'you' edit](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_callYouIshmael.jpg)  
 While it is good to refer to one individual character as 'you' throughout the whole text, this might be hard, if not impossible for some sources. In these cases it is viable to add a phrase along the lines of `You are now Queequeg.`, preferably as player input chunk, to change perspective - switching characters. If this is done, it has to be done *explicitly* and at a fitting spot - this is crucial to not teach the model to just switch main character by itself or become 'confused' about how 'you' is when finetuned with the data.  
+The other main part of making the text conform to the textadventure format standards is changing the tense to present tense:  
+![ChunkStack chunk with edited tense](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_thisYearYouGoWhaling.jpg)  
+This means not only changing the grammatical tense, but also to set the events described in the source text to happen in the present, 'right now'. Depending on the source text, this can be rather easy (for example when reformatting CYOA source texts) or a great challenge to the editors creative writing abilities (for example when reformatting verbose classic literature). When reformatting narrative prose, *specially* classic literature, great care should be taken to preserve as much of the original style and content as possible. In short - if the AI should write like Melville was your GM, keep as much Melville in the text as possible.  
 ## The Flow
 (WIP)
 # Combining Chunks and the Finished Product

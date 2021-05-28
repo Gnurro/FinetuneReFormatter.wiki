@@ -157,17 +157,23 @@ How to add finishing touches, combine the chunks and export the resulting data. 
 To go to ChunkCombiner mode, select it from the Mode menu at the top.  
 This is how ChunkCombiner mode looks (initially):  
 ![ChunkCombiner mode with unsaved type handling](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkCombiner_HowTo_overview.jpg)  
-FinetuneReFormatter will check the ChunkFile for chunk type tag when it enters ChunkCombiner mode. Total chunk amount, found chunk types and their amounts are shown at the top.  
+FinetuneReFormatter will check the ChunkFile for chunk type tags when it enters ChunkCombiner mode. Total chunk amount, found chunk types and their amounts are shown at the top.  
 NOTE: Only chunk types of chunks in the ChunkFile are shown - a ChunkFile may contain handling data for more types, but these will not be shown if there are no chunks of these types in the file. (This may change in upcoming versions.)  
+NOTE: Order of chunk types is arbitrary and can change. This has no other effect than different order in the GUI.  
 ### Chunk Type Handling
-ChunkFiles are created without chunk type handling data in InitialPrep mode. If the ChunkFile does not contain handling data for a chunk type that is found in the ChunkFile, **(not saved)** is shown next to the chunk type tag, as seen on the image above.  
+ChunkFiles are created without chunk type handling data in InitialPrep mode. If the ChunkFile does not contain handling data for a chunk type that is found in the chunks, **(not saved)** is shown next to the chunk type tag (**d**), as seen on the image above.  
 #### Adding Newlines By Chunk Type
-Check the 'Add newline before'/'Add newline before' checkboxes to add line breaks around each chunk of the corresponding type on export.  
+Check the 'Add newline before'/'Add newline before' checkboxes (**e**) to add line breaks around each chunk of the corresponding type on export.  
 PlayerInput chunks should have both of these to separate input lines from source text/intended output lines to follow the format standard.  
 #### Prefix By Chunk Type
-The text in this text field will be added to the beginning of each chunk of the corresponding type. If a newline is also added to the beginning, this text will be added after the newline.  
-For player inputs, the prefix is `> You`.  
+The text in the prefix text field (**f**) will be added to the beginning of each chunk of the corresponding type. If a newline is also added to the beginning, this text will be added after the newline.  
+For player inputs, the standard prefix is `> You`.  
 NOTE: This option is less viable for third person, but different chunk types for different acting characters can be made to still use the batch insert utility. Adding a new chunk type is as simple as using a new chunk type tag in ChunkStack mode.  
 #### Suffix By Chunk Type
-The text in this text field will be added to the end of each chunk of the corresponding type. If a newline is also added to the end, this text will be added before the newline.  
-For player inputs, the suffix is `.`.
+The text in the suffix text field (**g**) will be added to the end of each chunk of the corresponding type. If a newline is also added to the end, this text will be added before the newline.  
+For player inputs, the standard suffix is `.`.  
+#### Saving Chunk Type Handling Data
+Once chunk type handling data has been set, click the [Save type handling data] button (**a**) at the top to store the data in the ChunkFile. Once the ChunkFile contains handling data for the chunk types shown, the **(not saved)** notification will disappear.  
+NOTE: Changes to chunk type handling data for chunk types that have defined handling data in the ChunkFile will *not* show the (not saved) notification again. Make sure to use the File menu 'Save' at the top  or press [Ctrl]+[S] to save the changes to the ChunkFile.  
+Once chunk type handling is properly set and the handling data saved, ChunkCombiner should look like this:  
+![ChunkCombiner mode with properly set playerInput chunk type handling](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkCombiner_HowTo_playerInputProperHandling.jpg)  

@@ -148,6 +148,26 @@ Think of it as if a player in a TTRPG game says "I hit it with my axe." - you wo
 FinetuneReFormatter allows to apply batch formatting additions depending on chunk type for textadventure reformatting convenience. This means that any leading and following text and formatting that the format standard demands do not have to be added to each chunk text individually. These can be automatically added when the ChunkFile is eventually combined. Thus player inputs can be inserted as just the variable content for each, as shown above, and standard formatting - line breaks before and after the player input, `> You` at the start, `.` at the end - don't need to be written out at this point. (See below.)
 #### Token Counts
 Chunks - source text, but also play inputs - should conform to the token limits. The person doing the reformatting needs to decide if they want to pick 'oversized' chunks apart or preserve the original style of the source text - as this depends entirely on the source's style, it is hard to make recommendations on this. However, if the editor wants to keep the style of classic literature intact, 'oversized chunks' may be preferable over conforming to AI limitations. (See chunk 6 in the above example - fragmenting this run-on sentence would alter, if not remove peculiarities of Melville's writing style, which the editor wants to preserve as much as possible in this case.)  
-Player inputs are less restricted in terms of token 'allowance' than the source text (as source text is what the AI is supposed to learn to produce, mainly) and can be as elaborate as needed to 'keep the flow'. They should not be overly long, though, and the focus should be more on simulating the average player (who tends to be quite lazy in their inputs) than writing elaborate inputs to 'enhance the story' - keep in mind that an application using the finetuned model *will never output* these player inputs, but will instead actively prune anything that looks like player inputs.
+Player inputs are less restricted in terms of token 'allowance' than the source text (as source text is what the AI is supposed to learn to produce, mainly) and can be as elaborate as needed to 'keep the flow'. They should not be overly long, though, and the focus should be more on simulating the average player (who tends to be quite lazy in their inputs) than writing elaborate inputs to 'enhance the story' - keep in mind that an application using the finetuned model *will never output* these player inputs, but will instead actively prune anything that looks like player inputs.  
+  
+Once the whole ChunkFile has been reformatted, chunk type handling and export is done in ChunkCombiner mode.
 # Combining Chunks and the Finished Product
-(How to check the resulting textadventure-formatted texts, and how to assess other texts in the format.)
+How to add finishing touches, combine the chunks and export the resulting data. Also how to check the resulting textadventure-formatted texts, and how to assess other texts in the format.  
+## ChunkCombiner Mode
+To go to ChunkCombiner mode, select it from the Mode menu at the top.  
+This is how ChunkCombiner mode looks (initially):  
+![ChunkCombiner mode with unsaved type handling](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkCombiner_HowTo_overview.jpg)  
+FinetuneReFormatter will check the ChunkFile for chunk type tag when it enters ChunkCombiner mode. Total chunk amount, found chunk types and their amounts are shown at the top.  
+NOTE: Only chunk types of chunks in the ChunkFile are shown - a ChunkFile may contain handling data for more types, but these will not be shown if there are no chunks of these types in the file. (This may change in upcoming versions.)  
+### Chunk Type Handling
+ChunkFiles are created without chunk type handling data in InitialPrep mode. If the ChunkFile does not contain handling data for a chunk type that is found in the ChunkFile, **(not saved)** is shown next to the chunk type tag, as seen on the image above.  
+#### Adding Newlines By Chunk Type
+Check the 'Add newline before'/'Add newline before' checkboxes to add line breaks around each chunk of the corresponding type on export.  
+PlayerInput chunks should have both of these to separate input lines from source text/intended output lines to follow the format standard.  
+#### Prefix By Chunk Type
+The text in this text field will be added to the beginning of each chunk of the corresponding type. If a newline is also added to the beginning, this text will be added after the newline.  
+For player inputs, the prefix is `> You`.  
+NOTE: This option is less viable for third person, but different chunk types for different acting characters can be made to still use the batch insert utility. Adding a new chunk type is as simple as using a new chunk type tag in ChunkStack mode.  
+#### Suffix By Chunk Type
+The text in this text field will be added to the end of each chunk of the corresponding type. If a newline is also added to the end, this text will be added before the newline.  
+For player inputs, the suffix is `.`.

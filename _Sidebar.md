@@ -11,4 +11,5 @@
 [Inspection and Initial Preparation](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#inspection-and-initial-preparation)  
 [Using ChunkStack Mode](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#making-it-flow-using-chunkstack-mode)  
 [Basic Reformatting Edits](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#basic-textadventure-reformatting-edits)  
-[The Flow](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#the-flow)
+[The Flow](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#the-flow)  
+[Combining Chunks](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#combining-chunks-and-the-finished-product)

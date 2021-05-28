@@ -83,7 +83,19 @@ To automatically remove all double newlines still present in the current text, s
 One of the core features of FinetuneReFormatter, the chunking utility in InitialPrep mode allows to easily split source texts into 'chunks': Small text portions containing full sentences with a defined token amount. These are contained in the ChunkFile file format, which is used to conveniently handle chunks of different types and is intended to make creation of textadventure-formatted (and possibly other rolling-context) data easy and convenient.  
 Once major source text flaws have been fixed using SourceInspector and QuickFixes, the next step in textadventure reformatting is the creation of a ChunkFile. Default settings are set to fit with the default generation parameters of NovelAI.  
 (WIP; explanation of chunking process planned to go here.)  
-For textadventure reformatting, placeholder chunks for player actions should be inserted.  
+#### How Does It Chunk?
+First, FinetuneReFormatter splits the text into sentences (to check if anything goes wrong there, a .json array file with the text split into sentence s can be exported by clicking the [Split into sentences and save] button).  
+Then it goes through the list of sentences, checking the number of tokens each contains.  
+It then creates a chunk and adds sentences from the list to it until adding the next sentence would exceed the target token number.  
+Once the limit for a chunk would be exceeded, it is added to the list of chunks and a new chunk is started.  
+Once all sentences are put into chunks, they are assigned a chunk type (currently `sourceText`, but this might become configurable in upcoming versions). These chunk types will later be used for convenient batch operations (see below).
+#### Chunking Settings
+Chunking can be configured with these options (more might be added in upcoming versions):
+![InitialPrep Chunking settings](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/InitialPrep_HowTo_Chunking.jpg)  
+First, and most important, is the maximum number of tokens per chunk/token threshold (a). See above for its purpose. (High/low thresholds for later editing convenience might be added here in upcoming versions.)  
+For textadventure reformatting, placeholder chunks for player actions should be inserted. While chunks can be added and removed later (see below), adding placeholder chunks removes the need to add each player input chunk manually. To insert a placeholder chunk after each chunk of source text, check the 'Insert placeholder chunks' checkbox (b). Same as source text chunks, or any chunk, these placeholder chunks will have a type and a corresponding tag. This type/tag can be set for all placeholder chunks by typing a tag (max 12 characters) into the 'Placeholder type tag' text field (c) - this is neccessary to create proper ChunkFiles when the placeholder insert option is used. 'Placeholder text', set in the corresponding text field (d), will be added as the text content of each placeholder chunk, and while it is not neccessary, it can help with quickly identifying placeholder chunks later.  
+For ChunkFile export, a file suffix is added to the file name of the currently opened source text. This suffix automatically begins with the set maximum tokens per chunks, lead by a underscore _, and followed by the string in the suffix text field (e): If the source text file is named `MDCh1_raw.txt`, the ChunkFile will be named `MDCh1_raw_40tknChunks.json` with the settings shown above.  
+Click the [Create chunks and save] button (f) to save the resulting ChunkFile to the same location the source text file is located.
 # Making It Flow: Using ChunkStack Mode
 (How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.)
 # Combining Chunks and the Finished Product

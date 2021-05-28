@@ -82,9 +82,8 @@ To automatically remove all double newlines still present in the current text, s
 ### Chunking - Creating ChunkFiles
 One of the core features of FinetuneReFormatter, the chunking utility in InitialPrep mode allows to easily split source texts into 'chunks': Small text portions containing full sentences with a defined token amount. These are contained in the ChunkFile file format, which is used to conveniently handle chunks of different types and is intended to make creation of textadventure-formatted (and possibly other rolling-context) data easy and convenient.  
 Once major source text flaws have been fixed using SourceInspector and QuickFixes, the next step in textadventure reformatting is the creation of a ChunkFile. Default settings are set to fit with the default generation parameters of NovelAI.  
-(WIP; explanation of chunking process planned to go here.)  
 #### How Does It Chunk?
-First, FinetuneReFormatter splits the text into sentences (to check if anything goes wrong there, a .json array file with the text split into sentence s can be exported by clicking the [Split into sentences and save] button).  
+First, FinetuneReFormatter splits the text into sentences (to check if anything goes wrong there, a .json array file with the text split into sentences can be exported by clicking the [Split into sentences and save] button).  
 Then it goes through the list of sentences, checking the number of tokens each contains.  
 It then creates a chunk and adds sentences from the list to it until adding the next sentence would exceed the target token number.  
 Once the limit for a chunk would be exceeded, it is added to the list of chunks and a new chunk is started.  
@@ -100,7 +99,7 @@ Click the [Create chunks and save] button (f) to save the resulting ChunkFile to
 ChunkFiles are .json files containing data on the chunking settings used and chunk type handling data in addtion to the created chunks. Each chunk has its text content and a type tag.  
 This is an excerpt of a ChunkFile created from the first chapter of Moby Dick, using the settings shown above:  
 <pre>{"projectData": {"targetTknsPerChunk": 40, "tagTypeData": {}}, "chunks": [{"text": "Call me Ishmael.", "type": "sourceText"}, {"text": "act", "type": "playerInput"}, {"text": "Some years ago\u2014never mind how long precisely\u2014having little or no money in my purse, and nothing particular to interest me on shore, I thought I would sail about a little and see the watery part of the world.", "type": "sourceText"}, {"text": "act", "type": "playerInput"}, {"text": "It is a way I have of driving off the spleen and regulating the circulation.", "type": "sourceText"}, {"text": "act", "type": "playerInput"}, {"text": "Whenever I find myself growing grim about the mouth; whenever it is a damp, drizzly November in my soul; whenever I find myself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral I meet; and especially whenever my hypos get such an upper hand of me, that it requires a strong moral principle to prevent me from deliberately stepping into the street, and methodically knocking people\u2019s hats off\u2014then, I account it high time to get to sea as soon as I can.", "type": "sourceText"},  ... </pre>  
-(Tag type data will be added later, see below.)  
+(Tag type handling data will be added later, see below.)  
 This is just for illustration, as the next step in textadventure reformatting uses the ChunkStack mode of FinetuneReFormatter.
 # Making It Flow: Using ChunkStack Mode
 How to use the ChunkStack mode to create a good context flow, what to take care of when editing chunks and anticipating player inputs.  

@@ -108,6 +108,13 @@ ChunkFiles are opened the same way as source text files, by either starting Fine
 However, FinetuneReFormatter will detect the file type and will make different modes available for different file types: When a .json file is opened, it will have the ChunkStack and ChunkCombiner modes. These modes are used to edit and handle ChunkFiles. (Opening non-ChunkFile .json files will lead to errors.)  
 ChunkFiles will be shown in ChunkStack mode upon opening.
 ## ChunkStack Mode
-(WIP)
+This is how the Moby Dick chapter 1 ChunkFile created above looks in ChunkStack mode:  
+![ChunkStack mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_overview.jpg)  
+ChunkStack mode shows each chunk in the ChunkFile and it's data in a separate area. This allows to edit chunks individually, showing the amount of tokens of each immediatly when editing. Total number of tokens in all chunks currently in view is shown at the top.  
+To navigate through the ChunkFile, change the 'View beginning at chunk index:' number using the index number field (**a**). This can be done by clicking the arrows in the field, typing in a number after clicking on it or by moving the mosue cursor over it and scrolling with the mouse wheel. Chunks will be shown beginning from the chunk ID (short for index) set in the index number field. Chunk IDs are shown on each chunk (**c**). (More convenient ways to navigate are being investigated - I'm open for ideas. A scrollbar at the side will most likely not be very useful on large ChunkFiles. Keyboard shortcuts are planned.)  
+While the number of tokens in individual chunks will be shown immediatly upon editing on the chunk, the total number of tokens in view will only update automatically when the view index is changed. To check the number of tokens in view after editing single chunks without changing the view position, click the [Count] button (**b**) at the top.  
+### Single Chunk Editing
+![A single chunk in ChunkStack mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_singleChunk.jpg)  
+A single chunk in view has a text field (**a**) to edit it's text content, the chunks index/ID (**b**) in the ChunkFile, the number of tokens (**c**) in its text content and its type tag (**d**). Each chunk also has a dropdown menu (**e**) for further editing utilities.  
 # Combining Chunks and the Finished Product
 (How to check the resulting textadventure-formatted texts, and how to assess other texts in the format.)

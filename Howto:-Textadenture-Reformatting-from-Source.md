@@ -120,6 +120,10 @@ NOTE: Chunk text content edits are immediatly applied to the working data, but t
 #### [More] Utilities Dropdown
 ![[More] dropdown options on a ChunkStack chunk](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_chunkMore.jpg)  
 The dropdown allows to insert new chunks above and below the individual chunk, as well as deleting it. New chunks inserted this way will have the `generic` chunk type tag, and `PLACEHOLDER` as text content. (Configuration options for this are planned for upcoming versions.)  
-Clicking 'Edit chunk type' makes the chunk type tag field (**d**) editable. This is useful to set inserted chunks to a fitting type. NOTE: Editing type tags should be avoided, if possible, as a typo here will lead to complications later and might be hard to find (in v0.1.2/3; improved type/tag handling is planned, potentially turning the type tag text field into a dropdown to select from chunk types defined elsewhere).
+Clicking 'Edit chunk type' makes the chunk type tag field (**d**) editable. This is useful to set inserted chunks to a fitting type.  
+NOTE: Editing type tags should be avoided, if possible, as a typo here will lead to complications later and might be hard to find (in v0.1.2/3; improved type/tag handling is planned, potentially turning the type tag text field into a dropdown to select from chunk types defined elsewhere).  
+(More small fixes for chunk contents, like newline and trailing space character removal, might be added to this in upcoming versions.)  
+## The Flow
+(WIP)
 # Combining Chunks and the Finished Product
 (How to check the resulting textadventure-formatted texts, and how to assess other texts in the format.)

@@ -152,7 +152,7 @@ Player inputs are less restricted in terms of token 'allowance' than the source 
   
 Once the whole ChunkFile has been reformatted, chunk type handling and export is done in ChunkCombiner mode.
 # Combining Chunks and the Finished Product
-How to add finishing touches, combine the chunks and export the resulting data. Also how to check the resulting textadventure-formatted texts, and how to assess other texts in the format.  
+How to add finishing touches, combine the chunks and export the resulting data.  
 ## ChunkCombiner Mode
 To go to ChunkCombiner mode, select it from the Mode menu at the top.  
 This is how ChunkCombiner mode looks (initially):  

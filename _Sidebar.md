@@ -5,7 +5,7 @@
 [ChunkStack](https://github.com/Gnurro/FinetuneReFormatter/wiki/ChunkStack)  
 [ChunkCombiner](https://github.com/Gnurro/FinetuneReFormatter/wiki/ChunkCombiner)  
 [TokenExplorer](https://github.com/Gnurro/FinetuneReFormatter/wiki/TokenExplorer)  
-## [HowTo: Textadventure](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source)
+## [HowTo: Textadventure](https://github.com/Gnurro/FinetuneReFormatter/wiki/HowTo:-Textadventure-Reformatting-from-Source)
 [textadventure Format](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#textadventure-format)  
 [Picking Good Source Texts](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#picking-good-source-texts)  
 [Inspection and Initial Preparation](https://github.com/Gnurro/FinetuneReFormatter/wiki/Howto:-Textadenture-Reformatting-from-Source#inspection-and-initial-preparation)  

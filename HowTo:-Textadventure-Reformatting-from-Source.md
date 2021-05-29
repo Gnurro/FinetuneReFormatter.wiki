@@ -193,7 +193,5 @@ It is a way you have of driving off the spleen and regulating the circulation.
 Whenever you find yourself growing grim about the mouth; whenever it is a damp, drizzly November in your soul; whenever you find yourself involuntarily pausing before coffin warehouses, and bringing up the rear of every funeral you meet; and especially whenever your hypos get such an upper hand of you, that it requires a strong moral principle to prevent you from deliberately stepping into the street, and methodically knocking people’s hats off—then, you account it high time to get to sea as soon as you can.
 > You think about alternatives.
 This is your substitute for pistol and ball. With a philosophical flourish Cato throws himself upon his sword; you quietly take to the ship. There is nothing surprising in this.</pre>  
-...now hand it over, so we can get back to  
-`> You eat the MacLunky.`  
-asap. 😉  
+  
 (This HowTo will be improved and expanded over time as FinetuneReFormatter evolves. Please open an Issue if anything is missing, unclear or does not work as described here!)

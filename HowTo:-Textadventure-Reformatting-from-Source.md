@@ -35,7 +35,7 @@ How to use the SourceInspector and InitialPrep modes to clean a source text and 
 Upon starting FinetuneReFormatter, the introduction screen will be shown:  
 ![Introduction Screen](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/IntroScreen_view.jpg)  
 Click the [Open File] button and select the source text file to be worked on.  
-Source text files must be UTF-8 paintext files with the `.txt` file extension.  
+Source text files should be UTF-8 plaintext files with the `.txt` file extension. ANSI text will be converted to UTF-8, but other encodings produce a imcopatibility warning.  
 Once the file is successfully loaded, its name will be shown in the window title.  
 The file will then be opened and FinetuneReFormatter will display its content in SourceInspector mode.
 ## SourceInspector Mode

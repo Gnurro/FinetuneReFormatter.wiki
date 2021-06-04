@@ -36,7 +36,6 @@ Upon starting FinetuneReFormatter, the introduction screen will be shown:
 ![Introduction Screen](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/IntroScreen_view.jpg)  
 Click the [Open File] button and select the source text file to be worked on.  
 Source text files must be UTF-8 paintext files with the `.txt` file extension.  
-(Conversion from other plaintext encodings to UTF-8 is planned for upcoming versions.)  
 Once the file is successfully loaded, its name will be shown in the window title.  
 The file will then be opened and FinetuneReFormatter will display its content in SourceInspector mode.
 ## SourceInspector Mode
@@ -50,11 +49,12 @@ While headings like the chapter number and title are usually no issue in prose t
 Going through the text and removing these content flaws first can ease the later use of assisted and automated functions of FinetuneReFormatter.
 ### Line Break Flaws
 One of the major flaws many text sources come with is the use of large amounts of line breaks/newline characters. GPT models perceive line breaks as changes in topic/theme - but they are often part of text sources for the sake of (human) readability. A line break occurring in the middle of a sentence will make it hard for the model to learn the connections in that sentence.  
-(QuickFix for the text block format shown here is planned.)  
+(The 'Remove block layout' QuickFix can be used to quickly fix the block layout seen above, but should be used with care.)  
 #### 'Bad Newline' Checking
 SourceInspector has multiple checkers to find the position of badly placed newline characters.  
 ![Line Checking details](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_lineCheck.jpg)  
-These can be selected using the dropdown at the top (a). To the right of the newline checker selection (b), the currently focused 'bad newline' occurence and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the [◄] back (c) and [►] forward (d) buttons - this will place the text cursor exactly after the occurrence.  
+These can be selected using the dropdown at the top (a). To the right of the newline checker selection (b), the currently focused 'bad newline' occurence and the total number of 'bad newlines' found by the active mode is shown. Navigate through occurrences with the [◄] back (c) and [►] forward (d) buttons - this will place the text cursor exactly before the occurrence.  
+(Negative occurence numbers are visual only and will be fixed in upcoming versions. Click [◄] or [►] to reset the counter and show proper numbers.) 
 #### LineEnd Newline Checker
 LineEnd checks the end of every line in the text for the presence of characters that usually occur at the end of lines and sentences. These can be changed in the settings.json file. If the line does not end in one of these 'line enders', the newline character at its end will be considered 'bad'.  
 #### InLine Newline Checker
@@ -62,7 +62,6 @@ InLine checks for 'line enders' anywhere in each line, and considers lines that 
 #### NoDoubles Newline Checker
 NoDoubles checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
 #### Fixing Line Break Flaws
-(QuickFix for the text block format shown here is planned.)  
 Using the newline checkers, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (v0.1.2: Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.  
 This is the example text after all LineEnd flaws have been removed (paragraphs have also been consolidated into single lines):  
 ![SourceInspector after LineEnd fixing](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1_fixdLineEnds.jpg)   
@@ -72,7 +71,7 @@ While these can be removed 'by hand' by going through he occurrences and deletin
 ## InitialPrep Mode
 To go to InitialPrep mode from SourceInspector mode, select it from the Mode menu at the top:  
 ![Using the Mode menu to go to InitialPrep mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_goToInitialPrep.jpg)  
-Switching back to SourceInspector mode works the same way.  
+Switching back to SourceInspector mode works the same way. You can also quickly switch between modes by pressing [Ctrl]+[M] on the keyboard.  
 This is how the InitialPrep mode looks:  
 ![InitialPrep mode overview](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/InitialPrep_HowTo_overview.jpg)  
 Here, various statistics can be calculated and simple fixes applied to the currently opened text. Chunking for further textadventure formatting is also done here. 
@@ -94,7 +93,7 @@ Chunking can be configured with these options (more might be added in upcoming v
 First, and most important, is the maximum number of tokens per chunk/token threshold (a). See above for its purpose. (High/low thresholds for later editing convenience might be added here in upcoming versions.)  
 For textadventure reformatting, placeholder chunks for player actions should be inserted. While chunks can be added and removed later (see below), adding placeholder chunks removes the need to add each player input chunk manually. To insert a placeholder chunk after each chunk of source text, check the 'Insert placeholder chunks' checkbox (b). Same as source text chunks, or any chunk, these placeholder chunks will have a type and a corresponding tag. This type/tag can be set for all placeholder chunks by typing a tag (max 12 characters) into the 'Placeholder type tag' text field (c) - this is neccessary to create proper ChunkFiles when the placeholder insert option is used. 'Placeholder text', set in the corresponding text field (d), will be added as the text content of each placeholder chunk, and while it is not neccessary, it can help with quickly identifying placeholder chunks later.  
 For ChunkFile export, a file suffix is added to the file name of the currently opened source text. This suffix automatically begins with the set maximum tokens per chunks, lead by a underscore _, and followed by the string in the suffix text field (e): If the source text file is named `MDCh1_raw.txt`, the ChunkFile will be named `MDCh1_raw_40tknChunks.json` with the settings shown above.  
-Click the [Create chunks and save] button (f) to save the resulting ChunkFile to the same location the source text file is located.  
+Click the [Create chunks and save] button (**f**) to save the resulting ChunkFile to the same location the source text file is located.  
 #### ChunkFiles
 ChunkFiles are .json files containing data on the chunking settings used and chunk type handling data in addtion to the created chunks. Each chunk has its text content and a type tag.  
 This is an excerpt of a ChunkFile created from the first chapter of Moby Dick, using the settings shown above:  
@@ -111,7 +110,7 @@ ChunkFiles will be shown in ChunkStack mode upon opening.
 This is how the Moby Dick chapter 1 ChunkFile created above looks in ChunkStack mode:  
 ![ChunkStack mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_overview.jpg)  
 ChunkStack mode shows each chunk in the ChunkFile and it's data in a separate area. This allows to edit chunks individually, showing the amount of tokens of each immediatly when editing. Total number of tokens in all chunks currently in view is shown at the top.  
-To navigate through the ChunkFile, change the 'View beginning at chunk index:' number using the index number field (**a**). This can be done by clicking the arrows in the field, typing in a number after clicking on it or by moving the mosue cursor over it and scrolling with the mouse wheel. Chunks will be shown beginning from the chunk ID (short for index) set in the index number field. Chunk IDs are shown on each chunk (**c**). (More convenient ways to navigate are being investigated - I'm open for ideas. A scrollbar at the side will most likely not be very useful on large ChunkFiles. Keyboard shortcuts are planned.)  
+To navigate through the ChunkFile, change the 'View beginning at chunk index:' number using the index number field (**a**). This can be done by clicking the arrows in the field, typing in a number after clicking on it or by moving the mosue cursor over it and scrolling with the mouse wheel. Chunks will be shown beginning from the chunk ID (short for index) set in the index number field. Chunk IDs are shown on each chunk (**c**). Use [Ctrl] + arrow keys to navigate through the chunk stack: [Ctrl]+[Down] to move view down the stack, [Ctrl]+[Up] to move view up the stack.  
 While the number of tokens in individual chunks will be shown immediatly upon editing on the chunk, the total number of tokens in view will only update automatically when the view index is changed. To check the number of tokens in view after editing single chunks without changing the view position, click the [Count] button (**b**) at the top.  
 ### Single Chunk Editing
 ![A single chunk in ChunkStack mode](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_singleChunk.jpg)  
@@ -121,7 +120,7 @@ NOTE: Chunk text content edits are immediatly applied to the working data, but t
 ![[More] dropdown options on a ChunkStack chunk](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/ChunkStack_HowTo_chunkMore.jpg)  
 The dropdown allows to insert new chunks above and below the individual chunk, as well as deleting it. New chunks inserted this way will have the `generic` chunk type tag, and `PLACEHOLDER` as text content. (Configuration options for this are planned for upcoming versions.)  
 Clicking 'Edit chunk type' makes the chunk type tag field (**d**) editable. This is useful to set inserted chunks to a fitting type.  
-NOTE: Editing type tags should be avoided, if possible, as a typo here will lead to complications later and might be hard to find (in v0.1.2/3; improved type/tag handling is planned, potentially turning the type tag text field into a dropdown to select from chunk types defined elsewhere).  
+NOTE: Editing type tags should be avoided, if possible, as a typo here will lead to complications later and might be hard to find (in v0.1.2/3, v0.2.0; improved type/tag handling is planned, potentially turning the type tag text field into a dropdown to select from chunk types defined elsewhere).  
 (More small fixes for chunk contents, like newline and trailing space character removal, might be added to this in upcoming versions.)  
 ## Basic Textadventure Reformatting Edits
 At this point in the textadventure reformatting process, most of the text work will be done.  

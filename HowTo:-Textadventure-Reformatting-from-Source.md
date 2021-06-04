@@ -62,7 +62,7 @@ InLine checks for 'line enders' anywhere in each line, and considers lines that 
 #### NoDoubles Newline Checker
 NoDoubles checks for empty lines, considering two adjacent newline characters 'bad'. While these can be used as paragraph breaks in prose texts, they should be removed for textadventure data. (All double newlines can be automatically removed with a single button press in InitialPrep mode; see below.)  
 #### Fixing Line Break Flaws
-Using the newline checkers, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. (v0.1.2: Current bug with the [►] button moving one occurrence too far will be fixed...) This will remove the 'bad newline' character.  
+Using the newline checkers, fixing 'bad newlines' can be as easy as clicking the [►] button, then pressing [Del] and [Space] on the keyboard. This will remove the 'bad newline' character.  
 This is the example text after all LineEnd flaws have been removed (paragraphs have also been consolidated into single lines):  
 ![SourceInspector after LineEnd fixing](https://github.com/Gnurro/FinetuneReFormatter/blob/development/Docs/SourceInspector_HowTo_MDch1_fixdLineEnds.jpg)   
 However, there are still double newlines, as can be seen with NoDoubles newline checking mode active:  

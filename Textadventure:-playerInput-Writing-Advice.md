@@ -20,6 +20,10 @@ Keep in mind to not use 'think' as a 'easy way out' - what is thought about must
 ## 'ponder'/'wonder'
 (WIP)
 ## 'want'
-(WIP)
+(WIP)  
+# Referring and Pronouns
+When to use and when to avoid pronouns and indirect references in playerInputs. (WIP)  
+<pre>> You figure out what this means.
+But that same image, we ourselves see in all rivers and oceans. It is the image of the ungraspable phantom of life; and this is the key to it all.</pre>
 # Afterword
 Keep in mind that this is only advice and not a strict guideline. The initial author of this advice uses these as they are sated above, but other reformatters/editors may use them differently. There is no objectively 'best practice' for this, as this is one of the first projects to create a dataset like this at all.

@@ -1,7 +1,7 @@
-Examples and explanations on writing playerInput chunk content.  
-# 'Internal' Actions
-While physical actions performed by the player are easy to anticipate and write ('hit it with your axe'), 'internal' actions or 'actions of the mind' can be hard to anticipate, but with a little practice they offer a lot of flexibility and are often the only way to translate narrative prose into the textadventure format. As this specially useful for classic literature with different narrative perspectives, reformatting Melville's Moby Dick will be used here as examples.  
+Examples and explanations on writing playerInput chunk content.    
 As the most important aspect of a basic player input is the verb coming right after the second person pronoun (or the third person pronoun or name for third person perspective), these will be used to organize this advice document.  
+# 'Internal' Actions
+While physical actions performed by the player are easy to anticipate and write ('hit it with your axe'), 'internal' actions or 'actions of the mind' can be hard to anticipate, but with a little practice they offer a lot of flexibility and are often the only way to translate narrative prose into the textadventure format. As this specially useful for classic literature with different narrative perspectives, reformatting Melville's Moby Dick will be used here as examples.
 ## 'think (about)'
 'think X', 'think about X' or 'think that X' are useful before sourceText that is in the perspective of the main characters ('you', for 2ndP) and expresses any kind of subjective assessment or elaboration. This works well for personal narrators' description of situations which are not 'currently happening', as well.  
 For example, the main character in Moby Dick is reminiscing about the crowds of people who visit the seaside on the Manhattan peninsula in the first chapter. He - in the reformatted version, 'you' - describes this in a subjective fashion, and thus 'think' seems most appropriate to lead to these sourceText passages.  

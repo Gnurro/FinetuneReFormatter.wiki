@@ -15,7 +15,8 @@ If they but knew it, almost all men in their degree, some time or other, cherish
 > You think of a place that is very close to the sea.
 There now is your insular city of the Manhattoes, belted round by wharves as Indian isles by coral reefs—commerce surrounds it with her surf.
 > You think of how close Manhattan is to the ocean.
-Right and left, the streets take you waterward.</pre>
+Right and left, the streets take you waterward.</pre>  
+Keep in mind to not use 'think' as a 'easy way out' - what is thought about must still fit with what follows in the next sourceText.
 ## 'ponder'/'wonder'
 (WIP)
 ## 'want'

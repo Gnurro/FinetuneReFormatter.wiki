@@ -8,5 +8,7 @@ For example, the main character in Moby Dick is reminiscing about the crowds of 
 (WIP: Example text/images to be added.)
 ## 'ponder'/'wonder'
 (WIP)
+## 'want'
+(WIP)
 # Afterword
 Keep in mind that this is only advice and not a strict guideline. The initial author of this advice uses these as they are sated above, but other reformatters/editors may use them differently. There is no objectively 'best practice' for this, as this is one of the first projects to create a dataset like this at all.
